@@ -10,13 +10,28 @@
   <main class="dashboard">
     <section class="intro">
       <p class="eyebrow">Student Productivity Dashboard</p>
-      <h1>Plan today, focus now, finish calmly.</h1>
-      <p>A simple browser dashboard for tasks, study sessions, and a small motivation boost.</p>
+      <h1>A calm dashboard for focused student work.</h1>
+      <p>Plan tasks, run a focused study session, and keep a small motivation note in one simple browser app.</p>
     </section>
 
     <section class="quote-card">
       <span>Daily motivation</span>
       <p id="quoteText">Small steps still count.</p>
+    </section>
+
+    <section class="summary-row" aria-label="Dashboard features">
+      <div>
+        <span>01</span>
+        <strong>Tasks saved locally</strong>
+      </div>
+      <div>
+        <span>02</span>
+        <strong>25-minute timer</strong>
+      </div>
+      <div>
+        <span>03</span>
+        <strong>Simple daily reset</strong>
+      </div>
     </section>
 
     <section class="grid">
@@ -29,7 +44,7 @@
           <span id="taskCount">0 tasks</span>
         </div>
         <form id="taskForm" class="task-form">
-          <input id="taskInput" type="text" placeholder="Add a study task..." aria-label="New task">
+          <input id="taskInput" type="text" placeholder="Add a study task, homework item, or reminder..." aria-label="New task">
           <button type="submit">Add</button>
         </form>
         <ul id="taskList" class="task-list"></ul>

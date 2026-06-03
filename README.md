@@ -1,10 +1,14 @@
 # Student Productivity Dashboard
 
-A simple web app by Kristela that helps students organize their day with tasks, a study timer, and a daily motivation quote.
+A simple student dashboard by Kristela for planning tasks, running a focus timer, and showing a daily motivation quote.
 
 ## Live Demo
 
 https://kristela313.github.io/student-productivity-dashboard/
+
+## Purpose
+
+This project is designed as a practical browser app for students. It keeps the feature set small, but focuses on useful interactions, clean spacing, and a calm dashboard layout.
 
 ## Features
 
@@ -14,7 +18,7 @@ https://kristela313.github.io/student-productivity-dashboard/
 - Save tasks with localStorage
 - 25-minute study timer with start, pause, and reset controls
 - Daily motivation quote
-- Clean responsive dashboard UI
+- Responsive dashboard UI
 
 ## Screenshot Placeholder
 
@@ -28,17 +32,18 @@ Add a screenshot here after publishing:
 - CSS
 - JavaScript
 
-## Setup Instructions
+## What I Practiced
+
+- DOM manipulation
+- Saving data in the browser with localStorage
+- Building a timer with JavaScript
+- Improving form, button, and card UI states
+- Designing a simple tool around a real student routine
+
+## How to Run
 
 1. Download or clone the project.
 2. Open `index.html` in a browser.
-3. Add tasks and use the timer. Your tasks will stay saved in the same browser.
+3. Add tasks and use the timer.
 
 No frameworks, build tools, paid APIs, or accounts are required.
-
-## Learning Goals
-
-- Practice DOM manipulation with JavaScript
-- Use localStorage to save simple app data
-- Build a responsive dashboard layout
-- Create practical tools for student routines

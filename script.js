@@ -36,24 +36,33 @@ function renderTasks() {
     const item = document.createElement("li");
     item.className = `task-item ${task.completed ? "completed" : ""}`;
 
-    item.innerHTML = `
-      <input type="checkbox" ${task.completed ? "checked" : ""} aria-label="Mark task complete">
-      <span>${task.text}</span>
-      <button class="delete-task" type="button" aria-label="Delete task">×</button>
-    `;
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.checked = task.completed;
+    checkbox.setAttribute("aria-label", "Mark task complete");
 
-    item.querySelector("input").addEventListener("change", () => {
+    const taskText = document.createElement("span");
+    taskText.textContent = task.text;
+
+    const deleteButton = document.createElement("button");
+    deleteButton.className = "delete-task";
+    deleteButton.type = "button";
+    deleteButton.setAttribute("aria-label", "Delete task");
+    deleteButton.textContent = "×";
+
+    checkbox.addEventListener("change", () => {
       task.completed = !task.completed;
       saveTasks();
       renderTasks();
     });
 
-    item.querySelector("button").addEventListener("click", () => {
+    deleteButton.addEventListener("click", () => {
       tasks = tasks.filter((savedTask) => savedTask.id !== task.id);
       saveTasks();
       renderTasks();
     });
 
+    item.append(checkbox, taskText, deleteButton);
     taskList.appendChild(item);
   });
 
