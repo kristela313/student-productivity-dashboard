@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Productivity Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="dashboard">
+    <section class="intro">
+      <p class="eyebrow">Student Productivity Dashboard</p>
+      <h1>Plan today, focus now, finish calmly.</h1>
+      <p>A simple browser dashboard for tasks, study sessions, and a small motivation boost.</p>
+    </section>
+
+    <section class="quote-card">
+      <span>Daily motivation</span>
+      <p id="quoteText">Small steps still count.</p>
+    </section>
+
+    <section class="grid">
+      <article class="panel tasks-panel">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Tasks</p>
+            <h2>Today's list</h2>
+          </div>
+          <span id="taskCount">0 tasks</span>
+        </div>
+        <form id="taskForm" class="task-form">
+          <input id="taskInput" type="text" placeholder="Add a study task..." aria-label="New task">
+          <button type="submit">Add</button>
+        </form>
+        <ul id="taskList" class="task-list"></ul>
+      </article>
+
+      <article class="panel timer-panel">
+        <p class="eyebrow">Study Timer</p>
+        <h2>Focus session</h2>
+        <div id="timerDisplay" class="timer">25:00</div>
+        <div class="timer-controls">
+          <button id="startTimer" type="button">Start</button>
+          <button id="pauseTimer" type="button">Pause</button>
+          <button id="resetTimer" type="button">Reset</button>
+        </div>
+        <p class="timer-note">A 25-minute session is long enough to make progress and short enough to begin.</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
